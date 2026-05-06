@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P6XD40573V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P6XD40573V');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Full port vs reduced port ball valve: compare Cv values, pressure drop, cost, and learn which bore type is right for your piping system. Data-driven guide with sizing tables.">
+    <meta name="keywords" content="full port ball valve, reduced port ball valve, full bore ball valve, Cv value ball valve, ball valve pressure drop, full port vs reduced port, ball valve flow coefficient">
+    <meta name="author" content="LINS Valve Industrial Co., Ltd.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.linsvalve.com/pages/full-port-vs-reduced-port-ball-valve.html">
+    <title>Full Port vs Reduced Port Ball Valve: Performance & Cost Comparison | LINS Valve</title>
+
+    <meta property="og:title" content="Full Port vs Reduced Port Ball Valve: Performance & Cost Comparison">
+    <meta property="og:description" content="Compare full port and reduced port ball valves — Cv values, pressure drop impact, cost differences, and selection guide for data center cooling, HVAC, and industrial systems.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.linsvalve.com/pages/full-port-vs-reduced-port-ball-valve.html">
+    <meta property="og:site_name" content="LINS Valve">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Full Port vs Reduced Port Ball Valve: Performance & Cost Comparison",
+        "description": "Complete comparison of full port and reduced port ball valves including Cv values, pressure drop, cost, and application-specific selection guidance.",
+        "author": {
+            "@type": "Organization",
+            "name": "LINS Valve Industrial Co., Ltd.",
+            "url": "https://www.linsvalve.com"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "LINS Valve Industrial Co., Ltd."
+        },
+        "datePublished": "2026-03-24",
+        "dateModified": "2026-03-24",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.linsvalve.com/pages/full-port-vs-reduced-port-ball-valve.html"
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Can full port ball valves be used for pipeline pigging?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Full port is required for pigging operations because the pig must pass through the valve unobstructed. Reduced port valves block pig passage due to the smaller bore."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does a reduced port valve affect system efficiency?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It depends on the system. In low-velocity systems (e.g., HVAC branches), the added pressure drop is negligible. In high-velocity or pressure-sensitive systems (e.g., chemical processing), full port is preferred."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What sizes does LINS Valve offer in full port?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "LINS Valve manufactures full port SS316 ball valves from 1/4 inch to 4 inches, available in NPT, BSP, Socket Weld, and flanged connections. Certifications include ISO 9001:2015, CSA, and WRAS."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .article-body {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 48px 20px 80px;
+        }
+
+        .article-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #666;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+            transition: color 0.2s;
+        }
+
+        .article-back:hover {
+            color: #1a1a2e;
+        }
+
+        .article-meta-bar {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+
+        .article-meta-bar .news-tag {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 4px 14px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .article-meta-bar .date {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .article-body h1 {
+            font-size: 2.2rem;
+            color: #1a1a2e;
+            line-height: 1.3;
+            margin-bottom: 24px;
+        }
+
+        .tldr-box {
+            background: #f0f7ff;
+            border-left: 4px solid #1a1a2e;
+            padding: 24px 28px;
+            margin-bottom: 40px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tldr-box h2 {
+            font-size: 1rem;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            border: none;
+            padding: 0;
+        }
+
+        .tldr-box p {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .article-body h2 {
+            font-size: 1.5rem;
+            color: #1a1a2e;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e8e8e8;
+        }
+
+        .article-body h3 {
+            font-size: 1.15rem;
+            color: #333;
+            margin: 28px 0 12px;
+        }
+
+        .article-body p {
+            margin-bottom: 16px;
+            font-size: 1rem;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .article-body ul, .article-body ol {
+            margin: 12px 0 20px 24px;
+        }
+
+        .article-body li {
+            margin-bottom: 8px;
+            font-size: 1rem;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .article-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0 32px;
+            font-size: 0.92rem;
+        }
+
+        .article-table th {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 12px 14px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .article-table td {
+            padding: 11px 14px;
+            border-bottom: 1px solid #e8e8e8;
+            color: #444;
+        }
+
+        .article-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .tip-box {
+            background: #fff8e1;
+            border: 1px solid #ffcc02;
+            padding: 18px 22px;
+            border-radius: 8px;
+            margin: 24px 0;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .tip-box strong {
+            color: #e65100;
+        }
+
+        .product-showcase {
+            display: flex;
+            gap: 32px;
+            margin: 32px 0;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .product-showcase .product-img {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+        }
+
+        .product-showcase .product-img img {
+            max-width: 100%;
+            max-height: 220px;
+            object-fit: contain;
+        }
+
+        .product-showcase .product-img p {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 8px;
+        }
+
+        .faq-section {
+            margin-top: 40px;
+        }
+
+        .faq-item {
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            margin-bottom: 14px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: #f5f5f5;
+            padding: 16px 22px;
+            font-weight: 600;
+            font-size: 1rem;
+            color: #1a1a2e;
+        }
+
+        .faq-answer {
+            padding: 16px 22px;
+            color: #444;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .internal-links {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 24px 28px;
+            margin: 40px 0;
+        }
+
+        .internal-links h3 {
+            margin-top: 0;
+            color: #1a1a2e;
+        }
+
+        .internal-links a {
+            color: #1a1a2e;
+            font-weight: 500;
+        }
+
+        .internal-links a:hover {
+            text-decoration: underline;
+        }
+
+        .lang-divider {
+            text-align: center;
+            margin: 60px 0 40px;
+            padding: 20px 0;
+            border-top: 2px solid #1a1a2e;
+            border-bottom: 2px solid #1a1a2e;
+        }
+
+        .lang-divider span {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #1a1a2e;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .article-body h1 {
+                font-size: 1.5rem;
+            }
+
+            .article-body {
+                padding: 32px 16px 60px;
+            }
+
+            .article-table th, .article-table td {
+                padding: 8px 8px;
+                font-size: 0.82rem;
+            }
+
+            .product-showcase {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <span class="logo-name">LINS VALVE</span>
+                <span class="logo-divider"></span>
+                <span class="logo-sub">毅勳凡而工業股份有限公司<em>since 1945</em></span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Home <span class="nav-zh">首頁</span></a></li>
+                    <li><a href="products.html">Product <span class="nav-zh">產品</span></a></li>
+                    <li><a href="odm.html">ODM Service <span class="nav-zh">代工</span></a></li>
+                    <li><a href="information.html" class="active">Blog <span class="nav-zh">部落格</span></a></li>
+                    <li><a href="contact.html">Contact Us <span class="nav-zh">聯繫</span></a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="page-label">Technical</span>
+                <h1>Full Port vs Reduced Port Ball Valve</h1>
+                <p class="zh">全通徑 vs 縮徑球閥比較</p>
+                <p>Performance & Cost Comparison</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ARTICLE ==================== -->
+    <div class="article-body">
+        <a href="information.html" class="article-back">&larr; Back to News</a>
+
+        <div class="article-meta-bar">
+            <span class="news-tag">Technical</span>
+            <span class="date">24th March 2026</span>
+        </div>
+
+        <!-- ==================== ENGLISH VERSION ==================== -->
+        <section id="en-version">
+
+        <h1>Full Port vs Reduced Port Ball Valve: Flow, Pressure Drop & Cost Comparison</h1>
+
+        <!-- GEO: TLDR in first 200 words -->
+        <div class="tldr-box">
+            <h2>Key Takeaway</h2>
+            <p>A <strong>full port ball valve</strong> has a bore diameter matching the pipe ID, delivering near-zero flow restriction and 30–50% higher Cv than a reduced port design. A <strong>reduced port valve</strong> uses a bore one or two sizes smaller than the pipe, costing 15–30% less. Choose based on your system's pressure drop tolerance, Cv requirements, and budget.</p>
+        </div>
+
+        <!-- SVG Diagram: Full Port vs Reduced Port cross-section -->
+        <div style="margin:32px 0;">
+            <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;background:#f8f9fa;border-radius:12px;padding:20px;" role="img" aria-label="Cross-section diagram comparing full port and reduced port ball valve bore sizes">
+                <!-- Full Port Side -->
+                <text x="200" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a2e">Full Port</text>
+                <!-- Pipe -->
+                <rect x="50" y="80" width="300" height="100" rx="4" fill="none" stroke="#ccc" stroke-width="2"/>
+                <!-- Flow path - full bore -->
+                <rect x="50" y="105" width="300" height="50" fill="#d4edda" stroke="#2d6a4f" stroke-width="1.5" rx="2"/>
+                <!-- Ball -->
+                <circle cx="200" cy="130" r="55" fill="none" stroke="#1a1a2e" stroke-width="2.5"/>
+                <!-- Bore opening - full size -->
+                <rect x="145" y="105" width="110" height="50" fill="#a8d5ba" stroke="#2d6a4f" stroke-width="1.5" rx="2"/>
+                <!-- Arrows -->
+                <polygon points="60,130 80,118 80,142" fill="#2d6a4f"/>
+                <polygon points="340,130 320,118 320,142" fill="#2d6a4f"/>
+                <!-- Labels -->
+                <text x="200" y="210" text-anchor="middle" font-size="13" fill="#444">Bore = Pipe ID (25.4mm for 1")</text>
+                <text x="200" y="230" text-anchor="middle" font-size="12" fill="#2d6a4f" font-weight="600">Cv = 60 | Near-zero pressure drop</text>
+
+                <!-- Reduced Port Side -->
+                <text x="600" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a2e">Reduced Port</text>
+                <!-- Pipe -->
+                <rect x="450" y="80" width="300" height="100" rx="4" fill="none" stroke="#ccc" stroke-width="2"/>
+                <!-- Flow path - narrowing -->
+                <polygon points="450,105 530,115 670,115 750,105 750,155 670,145 530,145 450,155" fill="#fde8e8" stroke="#c0392b" stroke-width="1.5"/>
+                <!-- Ball -->
+                <circle cx="600" cy="130" r="55" fill="none" stroke="#1a1a2e" stroke-width="2.5"/>
+                <!-- Bore opening - reduced -->
+                <rect x="560" y="115" width="80" height="30" fill="#f5b7b1" stroke="#c0392b" stroke-width="1.5" rx="2"/>
+                <!-- Arrows -->
+                <polygon points="460,130 480,118 480,142" fill="#c0392b"/>
+                <polygon points="740,130 720,118 720,142" fill="#c0392b"/>
+                <!-- Labels -->
+                <text x="600" y="210" text-anchor="middle" font-size="13" fill="#444">Bore = Pipe ID - 1 size (19mm for 1")</text>
+                <text x="600" y="230" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="600">Cv = 30 | +100% pressure drop</text>
+
+                <!-- Divider -->
+                <line x1="400" y1="50" x2="400" y2="250" stroke="#ddd" stroke-width="1" stroke-dasharray="6,4"/>
+                <text x="400" y="265" text-anchor="middle" font-size="11" fill="#999">1" Ball Valve Comparison (ASME B16.34)</text>
+            </svg>
+        </div>
+
+        <h2>What Is a Full Port Ball Valve?</h2>
+        <p>A full port (also called "full bore") ball valve has a ball bore diameter equal to the nominal pipe ID. For example, a 1-inch full port valve has a ~25.4mm bore that matches a Schedule 40 pipe. When fully open, the fluid passes through with virtually no pressure drop. Per API 608 and ISO 17292, full port valves must achieve a Cv at least 90% of the theoretical maximum pipe flow.</p>
+        <p><strong>Best applications:</strong> Pipeline pigging, high-viscosity fluids, systems requiring maximum flow (e.g., data center CDU main loops).</p>
+
+        <h2>What Is a Reduced Port Ball Valve?</h2>
+        <p>A reduced port ball valve has a bore one nominal size smaller than the pipe. For example, a 1-inch reduced port valve has a ~19mm bore (equivalent to a 3/4" pipe). The fluid accelerates through the constriction, creating additional pressure drop.</p>
+        <p><strong>Best applications:</strong> Branch lines, low-flow systems, cost-sensitive bulk orders (e.g., HVAC branch piping).</p>
+
+        <h2>How Do Cv Values Compare Between Full Port and Reduced Port?</h2>
+
+        <table class="article-table">
+            <thead>
+                <tr>
+                    <th>Valve Size</th>
+                    <th>Full Port Cv</th>
+                    <th>Reduced Port Cv</th>
+                    <th>Cv Difference</th>
+                    <th>Pressure Drop Impact</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1/2"</td>
+                    <td>18</td>
+                    <td>8</td>
+                    <td>-56%</td>
+                    <td>+125%</td>
+                </tr>
+                <tr>
+                    <td>3/4"</td>
+                    <td>34</td>
+                    <td>17</td>
+                    <td>-50%</td>
+                    <td>+100%</td>
+                </tr>
+                <tr>
+                    <td>1"</td>
+                    <td>60</td>
+                    <td>30</td>
+                    <td>-50%</td>
+                    <td>+100%</td>
+                </tr>
+                <tr>
+                    <td>1-1/2"</td>
+                    <td>130</td>
+                    <td>70</td>
+                    <td>-46%</td>
+                    <td>+86%</td>
+                </tr>
+                <tr>
+                    <td>2"</td>
+                    <td>220</td>
+                    <td>120</td>
+                    <td>-45%</td>
+                    <td>+83%</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><em>Data based on ASME B16.34 standards and LINS Valve product testing.</em></p>
+
+        <h2>Which Should You Choose for Data Center Liquid Cooling?</h2>
+        <p>For AI data center CDU (Coolant Distribution Unit) systems, LINS Valve recommends:</p>
+
+        <table class="article-table">
+            <thead>
+                <tr>
+                    <th>Location in System</th>
+                    <th>Recommended Port</th>
+                    <th>Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Main Loop</strong></td>
+                    <td>Full Port</td>
+                    <td>Unrestricted glycol-water coolant flow for maximum heat dissipation</td>
+                </tr>
+                <tr>
+                    <td><strong>CDU Isolation Valves</strong></td>
+                    <td>Full Port 3PC</td>
+                    <td>Maintenance access without system shutdown</td>
+                </tr>
+                <tr>
+                    <td><strong>Branch Lines</strong></td>
+                    <td>Reduced Port</td>
+                    <td>Lower flow requirements, cost savings</td>
+                </tr>
+                <tr>
+                    <td><strong>Server Rack Supply/Return</strong></td>
+                    <td>Reduced Port</td>
+                    <td>Adequate flow for individual rack cooling</td>
+                </tr>
+                <tr>
+                    <td><strong>Bypass Lines</strong></td>
+                    <td>Full Port</td>
+                    <td>Must handle full system flow during maintenance</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- SVG Diagram: CDU system valve placement -->
+        <div style="margin:24px 0;">
+            <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;background:#f8f9fa;border-radius:12px;padding:20px;" role="img" aria-label="Data center CDU system diagram showing full port and reduced port valve placement">
+                <text x="400" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a2e">CDU System — Valve Port Selection Guide</text>
+
+                <!-- CDU Box -->
+                <rect x="300" y="60" width="200" height="80" rx="8" fill="#1a1a2e" stroke="none"/>
+                <text x="400" y="95" text-anchor="middle" font-size="14" fill="#fff" font-weight="600">CDU Unit</text>
+                <text x="400" y="115" text-anchor="middle" font-size="11" fill="#aaa">Coolant Distribution Unit</text>
+
+                <!-- Main Loop pipes -->
+                <line x1="300" y1="100" x2="100" y2="100" stroke="#2d6a4f" stroke-width="4"/>
+                <line x1="500" y1="100" x2="700" y2="100" stroke="#2d6a4f" stroke-width="4"/>
+
+                <!-- Main loop valves (Full Port) -->
+                <rect x="160" y="88" width="60" height="24" rx="4" fill="#2d6a4f"/>
+                <text x="190" y="104" text-anchor="middle" font-size="9" fill="#fff" font-weight="600">FULL PORT</text>
+                <rect x="580" y="88" width="60" height="24" rx="4" fill="#2d6a4f"/>
+                <text x="610" y="104" text-anchor="middle" font-size="9" fill="#fff" font-weight="600">FULL PORT</text>
+
+                <!-- Branch lines down -->
+                <line x1="100" y1="100" x2="100" y2="280" stroke="#3a7ca5" stroke-width="2.5"/>
+                <line x1="250" y1="100" x2="250" y2="280" stroke="#3a7ca5" stroke-width="2.5"/>
+                <line x1="550" y1="100" x2="550" y2="280" stroke="#3a7ca5" stroke-width="2.5"/>
+                <line x1="700" y1="100" x2="700" y2="280" stroke="#3a7ca5" stroke-width="2.5"/>
+
+                <!-- Branch valves (Reduced Port) -->
+                <rect x="80" y="155" width="40" height="20" rx="3" fill="#e67e22"/>
+                <text x="100" y="169" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">RP</text>
+                <rect x="230" y="155" width="40" height="20" rx="3" fill="#e67e22"/>
+                <text x="250" y="169" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">RP</text>
+                <rect x="530" y="155" width="40" height="20" rx="3" fill="#e67e22"/>
+                <text x="550" y="169" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">RP</text>
+                <rect x="680" y="155" width="40" height="20" rx="3" fill="#e67e22"/>
+                <text x="700" y="169" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">RP</text>
+
+                <!-- Server racks -->
+                <rect x="70" y="220" width="60" height="60" rx="4" fill="#e8e8e8" stroke="#ccc"/>
+                <text x="100" y="248" text-anchor="middle" font-size="9" fill="#666">Rack 1</text>
+                <rect x="220" y="220" width="60" height="60" rx="4" fill="#e8e8e8" stroke="#ccc"/>
+                <text x="250" y="248" text-anchor="middle" font-size="9" fill="#666">Rack 2</text>
+                <rect x="520" y="220" width="60" height="60" rx="4" fill="#e8e8e8" stroke="#ccc"/>
+                <text x="550" y="248" text-anchor="middle" font-size="9" fill="#666">Rack 3</text>
+                <rect x="670" y="220" width="60" height="60" rx="4" fill="#e8e8e8" stroke="#ccc"/>
+                <text x="700" y="248" text-anchor="middle" font-size="9" fill="#666">Rack 4</text>
+
+                <!-- Legend -->
+                <rect x="310" y="200" width="14" height="14" rx="2" fill="#2d6a4f"/>
+                <text x="330" y="212" font-size="11" fill="#444">Full Port — Main Loop (max flow)</text>
+                <rect x="310" y="225" width="14" height="14" rx="2" fill="#e67e22"/>
+                <text x="330" y="237" font-size="11" fill="#444">Reduced Port — Branch Lines (cost saving)</text>
+
+                <!-- Flow arrows on main loop -->
+                <polygon points="130,94 140,100 130,106" fill="#2d6a4f"/>
+                <polygon points="670,94 660,100 670,106" fill="#2d6a4f"/>
+            </svg>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-section">
+            <div class="faq-item">
+                <div class="faq-question">Can full port ball valves be used for pipeline pigging?</div>
+                <div class="faq-answer">Yes. Full port is required for pigging operations because the pig must pass through the valve unobstructed. Reduced port valves block pig passage due to the smaller bore.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Does a reduced port valve affect system efficiency?</div>
+                <div class="faq-answer">It depends on the system. In low-velocity systems (e.g., HVAC branches), the added pressure drop is negligible. In high-velocity or pressure-sensitive systems (e.g., chemical processing), full port is preferred.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What sizes does LINS Valve offer in full port?</div>
+                <div class="faq-answer">LINS Valve manufactures full port SS316 ball valves from 1/4" to 4", available in NPT, BSP, Socket Weld, and flanged connections. Certifications include ISO 9001:2015, CSA, and WRAS.</div>
+            </div>
+        </div>
+
+        <!-- Internal links -->
+        <div class="internal-links">
+            <h3>Related Articles</h3>
+            <ul>
+                <li><a href="industrial-ball-valve-guide.html">Industrial Ball Valve Guide: Types, Selection & Applications</a></li>
+                <li><a href="2-piece-vs-3-piece-ball-valve.html">2-Piece vs 3-Piece Ball Valve: Design Differences & When to Use Each</a></li>
+                <li><a href="ss316-vs-ss304-ball-valve.html">SS316 vs SS304 Ball Valve: Material Selection for Corrosive Environments</a></li>
+            </ul>
+        </div>
+
+        </section>
+
+
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-name">LINS VALVE</span>
+                    <p>For over 80 years, LINS Valve has manufactured precision stainless steel and copper alloy valves for global OEM partners. Made in Taiwan.</p>
+                    <p class="text-zh" style="font-family: var(--font-zh); font-size: 0.8rem;">毅勳凡而工業股份有限公司 — 臺灣製造。</p>
+                </div>
+                <div>
+                    <h4>Products</h4>
+                    <div class="footer-links">
+                        <a href="products.html#ball-valve">SS Ball Valve 不鏽鋼球閥</a>
+                        <a href="products.html#flanged-ball-valve">Flanged Ball Valve 法蘭球閥</a>
+                        <a href="products.html#bronze-ball-valve">Bronze Ball Valve 青銅球閥</a>
+                        <a href="products.html#check-valve">Check Valve 止回閥</a>
+                        <a href="products.html#y-strainer">Y-Strainer Y型過濾器</a>
+                        <a href="products.html#gate-valve">Gate Valve 閘閥</a>
+                        <a href="products.html#globe-valve">Globe Valve 截止閥</a>
+                        <a href="products.html#tmv">TMV 恆溫混合閥</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="../index.html">Main Page</a>
+                        <a href="products.html">Products</a>
+                        <a href="odm.html">ODM Service</a>
+                        <a href="information.html">Blog</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Taichung City, Taiwan<br>台灣台中市</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>+886-4-2639-2978</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>linsvalv@ms12.hinet.net</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 LINS Valve Industrial Co., Ltd. All rights reserved.</span>
+                <span>ISO 9001:2015 Certified | Made in Taiwan</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
