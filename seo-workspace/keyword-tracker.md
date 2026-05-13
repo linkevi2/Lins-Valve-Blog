@@ -45,7 +45,7 @@
 | ball valve OEM manufacturer | — | ⬜ 未覆蓋 |
 | custom ball valve manufacturer | — | ⬜ 未覆蓋 |
 | ball valve manufacturer ISO certified | — | ⬜ 未覆蓋 |
-| valve certifications ISO CSA ASSE | — | ⬜ 未覆蓋 |
+| valve certifications ISO CSA ASSE | #12 Valve Certifications Guide | ✅ |
 
 ### Tier 5：技術規格
 
