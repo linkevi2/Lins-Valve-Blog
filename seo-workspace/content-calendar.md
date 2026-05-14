@@ -38,7 +38,7 @@
 |---|---------|-----------|------|
 | 10 | Ball Valve Requirements for Data Center Liquid Cooling Systems | ball valve data center liquid cooling | ⬜ 待寫 |
 | 11 | How to Choose a Ball Valve OEM Manufacturer: 7 Key Criteria | ball valve OEM manufacturer | ⬜ 待寫 |
-| 12 | Understanding Valve Certifications: ISO, CSA, ASSE, WRAS, UL | valve certifications ISO CSA | ⬜ 待寫 |
+| 12 | Understanding Valve Certifications: ISO, CSA, ASSE, WRAS, UL | valve certifications ISO CSA | ✅ 完成 (5/13) |
 
 ---
 
